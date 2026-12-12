@@ -2,60 +2,72 @@
 <!DOCTYPE html>
 <html lang="am">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>1 ለ 5 – ስራ ፈጣሪ</title>
-  <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <style>
-    body {
-      margin: 0;
-      padding: 24px;
-      background: #101827;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    .logo {
-      color: #35b7ff;
-      font-size: 42px;
-      font-weight: bold;
-      margin-top: 45px;
-    }
-    h1 { font-size: 27px; }
-    p { color: #b9c4d3; line-height: 1.7; }
-    .card {
-      background: #1e2b3d;
-      padding: 22px;
-      border-radius: 16px;
-      margin-top: 30px;
-    }
-    .button {
-      display: block;
-      background: #2499e8;
-      color: white;
-      padding: 15px;
-      border-radius: 12px;
-      text-decoration: none;
-      margin-top: 20px;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 ለ 5 – ስራ ፈጣሪ</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:Arial,sans-serif;padding:22px}
+header{text-align:center;padding:35px 10px}
+.logo{font-size:48px;color:#35b7ff;font-weight:bold}
+h1{font-size:29px}
+p{color:#b9c4d3;line-height:1.8}
+.card{background:#202c40;padding:22px;border-radius:18px;margin:18px 0}
+button{background:#1685e8;color:white;border:0;padding:14px 22px;border-radius:10px;font-size:16px;width:100%;margin-top:12px}
+.price{color:#35b7ff;font-size:23px;font-weight:bold}
+footer{text-align:center;color:#9aa6b5;margin:35px 0}
+</style>
 </head>
 <body>
-  <div class="logo">1 : 5</div>
-  <h1>1 ለ 5 – ስራ ፈጣሪ</h1>
-  <p>ተማር • ክህሎት አዳብር • እድገትህን ተከታተል</p>
+<header>
+<div class="logo">1 : 5</div>
+<h1>1 ለ 5 – ስራ ፈጣሪ</h1>
+<p>ተማር • ክህሎት አዳብር • እድገትህን ተከታተል</p>
+</header>
 
-  <div class="card">
-    <h2>እንኳን ወደ መድረካችን በደህና መጣህ!</h2>
-    <p>የኦንላይን ትምህርቶችን በአንድ ቦታ ያግኙ።</p>
-    <p>የኮርስ ዝርዝር በቅርቡ ይጨመራል።</p>
-  </div>
+<div class="card">
+<h2>እንኳን ወደ 1 ለ 5 በደህና መጡ!</h2>
+<p>አዳዲስ ክህሎቶችን በመማር የስራ ፈጠራ እውቀትዎን ያዳብሩ።</p>
+</div>
 
-  <script>
-    const app = window.Telegram.WebApp;
-    app.ready();
-    app.expand();
-  </script>
+<h2>📚 የኮርስ ፕሮግራሞች</h2>
+
+<div class="card">
+<h3>የስራ ፈጠራ መሠረቶች</h3>
+<p>የንግድ ሀሳብ ማዳበርና ንግድ መጀመር።</p>
+<div class="price">6,000 ብር</div>
+<button onclick="alert('የክፍያ ስርዓቱ ገና አልተገናኘም።')">ኮርሱን ይግዙ</button>
+</div>
+
+<div class="card">
+<h3>ዲጂታል ንግድ</h3>
+<p>በኢንተርኔት ላይ ንግድ ለመስራት የሚረዱ ክህሎቶች።</p>
+<div class="price">በቅርቡ</div>
+</div>
+
+<div class="card">
+<h2>👤 የአባልነት መረጃ</h2>
+<p>አባል ለመሆን የሚፈልጉ ሰዎች የተዘጋጀውን ኮርስ በመግዛት ይመዘገባሉ።</p>
+<button onclick="alert('የአባልነት ምዝገባ ስርዓቱ በቅርቡ ይገናኛል።')">አባል ለመሆን</button>
+</div>
+
+<div class="card">
+<h2>🔗 የሪፈራል ስርዓት</h2>
+<p>የራስዎን የግብዣ ሊንክ በማግኘት ሌሎችን ይጋብዙ። የሽያጭ ክትትል ስርዓቱ ከተገናኘ በኋላ ይሰራል።</p>
+<button onclick="alert('የሪፈራል ሊንክ ስርዓቱ ገና አልተገናኘም።')">የእኔ ሊንክ</button>
+</div>
+
+<footer>
+<p>1 ለ 5 – ስራ ፈጣሪ</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+if(window.Telegram && window.Telegram.WebApp){
+ Telegram.WebApp.ready();
+ Telegram.WebApp.expand();
+}
+</script>
 </body>
 </html>
